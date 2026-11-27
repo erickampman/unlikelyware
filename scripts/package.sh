@@ -183,7 +183,7 @@ if [ "$KIND" = app ] && [ "$OS" = linux ]; then
     [ ${#APP_BINS[@]} -eq 1 ] && [ -x "${APP_BINS[0]}" ] \
         || die "expected one executable in bin/ after cmake --install, got: $(ls "$STAGE/bin" 2>/dev/null | tr '\n' ' ')"
     APP=$(basename "${APP_BINS[0]}")
-    [ -f "$STAGE/share/$APP/help/help.html" ] || die "cmake --install left no share/$APP/help/help.html"
+    [ -f "$STAGE/share/$APP/help/help.md" ] || die "cmake --install left no share/$APP/help/help.md"
     ls "$STAGE"/share/applications/*.desktop >/dev/null 2>&1 || die "cmake --install left no .desktop entry"
     for d in "$STAGE"/*; do
         case "$(basename "$d")" in bin|share) ;; *) die "cmake --install wrote $(basename "$d")/, not just bin/ and share/" ;; esac
