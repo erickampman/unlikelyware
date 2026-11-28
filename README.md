@@ -4,10 +4,11 @@ Ready-built downloads of Unlikelyware's MIDI 2.0 apps and plugins, for Linux and
 source for each one is in its own repo, linked below; this repo holds only the release packages
 and the scripts that make them.
 
-**0.9.0 is a preview.** Parameters and saved state may still change before 1.0.0, and the
-plugins are CLAP only for now. Testers are welcome: report what you find in the product's own
-repo (see [Support](#support)). Downloads are in this repo's [Releases](../../releases); watch
-the repo (Watch → Custom → Releases) to hear about new ones.
+**0.9.1 is a preview.** Parameters and saved state may still change before 1.0.0. The plugins
+are CLAP, and from 0.9.1 the synths and Retune are VST3 too, with AUv2 on macOS. Testers are
+welcome: report what you find in the product's own repo (see [Support](#support)). Downloads
+are in this repo's [Releases](../../releases); watch the repo (Watch → Custom → Releases) to
+hear about new ones.
 
 ## Products
 
@@ -26,29 +27,33 @@ the repo (Watch → Custom → Releases) to hear about new ones.
 | **NoteGran** | Granular synthesis with notes as the grains: Cloud, Chords, Grid, Burst and Buffer | [NoteGran](https://github.com/erickampman/NoteGran) |
 | **EDOSpread12** | Plays any equal division of the octave from an ordinary 12-key keyboard, each key on the step you give it | [EDOSpread12](https://github.com/erickampman/EDOSpread12) |
 
-StageHand and KeyboardEDO are apps; the others are CLAP plugins. Platforms: Linux x86-64 and
-macOS 26 or later (Apple Silicon). The macOS downloads are signed and notarized.
+StageHand and KeyboardEDO are apps; the others are plugins (formats below). Platforms: Linux
+x86-64 and macOS 26 or later (Apple Silicon). The macOS downloads are signed and notarized.
 
 ## Packages
 
-The current release is [0.9.0](../../releases/tag/v0.9.0), the first public preview. Each
+The current release is [0.9.1](../../releases/tag/v0.9.1), the second preview, which adds VST3
+and AUv2 to the plugins; the first, [0.9.0](../../releases/tag/v0.9.0), was CLAP only. Each
 product has one package per platform:
 
 | Product | Kind | macOS (Apple Silicon) | Linux (x86-64) |
 |---|---|---|---|
-| StageHand | App | [StageHand-0.9.0-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/StageHand-0.9.0-macos-arm64.zip) | [StageHand-0.9.0-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/StageHand-0.9.0-linux-x86_64.tar.gz) |
-| KeyboardEDO | App | [KeyboardEDO-0.9.0-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/KeyboardEDO-0.9.0-macos-arm64.zip) | [KeyboardEDO-0.9.0-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/KeyboardEDO-0.9.0-linux-x86_64.tar.gz) |
-| PlainOldSynth | CLAP instrument | [PlainOldSynth-0.9.0-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/PlainOldSynth-0.9.0-macos-arm64.zip) | [PlainOldSynth-0.9.0-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/PlainOldSynth-0.9.0-linux-x86_64.tar.gz) |
-| StruckSynth | CLAP instrument | [StruckSynth-0.9.0-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/StruckSynth-0.9.0-macos-arm64.zip) | [StruckSynth-0.9.0-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/StruckSynth-0.9.0-linux-x86_64.tar.gz) |
-| StruckRoom | CLAP instrument | [StruckRoom-0.9.0-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/StruckRoom-0.9.0-macos-arm64.zip) | [StruckRoom-0.9.0-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/StruckRoom-0.9.0-linux-x86_64.tar.gz) |
-| StruckGaussian | CLAP instrument | [StruckGaussian-0.9.0-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/StruckGaussian-0.9.0-macos-arm64.zip) | [StruckGaussian-0.9.0-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/StruckGaussian-0.9.0-linux-x86_64.tar.gz) |
-| StruckKit | CLAP instrument | [StruckKit-0.9.0-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/StruckKit-0.9.0-macos-arm64.zip) | [StruckKit-0.9.0-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/StruckKit-0.9.0-linux-x86_64.tar.gz) |
-| IFSynth | CLAP instrument | [IFSynth-0.9.0-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/IFSynth-0.9.0-macos-arm64.zip) | [IFSynth-0.9.0-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/IFSynth-0.9.0-linux-x86_64.tar.gz) |
-| ModicumFM | CLAP instrument | [ModicumFM-0.9.0-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/ModicumFM-0.9.0-macos-arm64.zip) | [ModicumFM-0.9.0-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/ModicumFM-0.9.0-linux-x86_64.tar.gz) |
-| Retune | CLAP note effect | [Retune-0.9.0-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/Retune-0.9.0-macos-arm64.zip) | [Retune-0.9.0-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/Retune-0.9.0-linux-x86_64.tar.gz) |
-| NoteGran | CLAP note effect | [NoteGran-0.9.0-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/NoteGran-0.9.0-macos-arm64.zip) | [NoteGran-0.9.0-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/NoteGran-0.9.0-linux-x86_64.tar.gz) |
-| EDOSpread12 | CLAP note effect | [EDOSpread12-0.9.0-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/EDOSpread12-0.9.0-macos-arm64.zip) | [EDOSpread12-0.9.0-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/EDOSpread12-0.9.0-linux-x86_64.tar.gz) |
-| | | [SHA256SUMS.txt](https://github.com/erickampman/unlikelyware/releases/download/v0.9.0/SHA256SUMS.txt) | |
+| StageHand | App | [StageHand-0.9.1-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/StageHand-0.9.1-macos-arm64.zip) | [StageHand-0.9.1-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/StageHand-0.9.1-linux-x86_64.tar.gz) |
+| KeyboardEDO | App | [KeyboardEDO-0.9.1-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/KeyboardEDO-0.9.1-macos-arm64.zip) | [KeyboardEDO-0.9.1-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/KeyboardEDO-0.9.1-linux-x86_64.tar.gz) |
+| PlainOldSynth | Instrument: CLAP, VST3, AUv2 | [PlainOldSynth-0.9.1-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/PlainOldSynth-0.9.1-macos-arm64.zip) | [PlainOldSynth-0.9.1-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/PlainOldSynth-0.9.1-linux-x86_64.tar.gz) |
+| StruckSynth | Instrument: CLAP, VST3, AUv2 | [StruckSynth-0.9.1-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/StruckSynth-0.9.1-macos-arm64.zip) | [StruckSynth-0.9.1-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/StruckSynth-0.9.1-linux-x86_64.tar.gz) |
+| StruckRoom | Instrument: CLAP, VST3, AUv2 | [StruckRoom-0.9.1-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/StruckRoom-0.9.1-macos-arm64.zip) | [StruckRoom-0.9.1-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/StruckRoom-0.9.1-linux-x86_64.tar.gz) |
+| StruckGaussian | Instrument: CLAP, VST3, AUv2 | [StruckGaussian-0.9.1-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/StruckGaussian-0.9.1-macos-arm64.zip) | [StruckGaussian-0.9.1-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/StruckGaussian-0.9.1-linux-x86_64.tar.gz) |
+| StruckKit | Instrument: CLAP, VST3, AUv2 | [StruckKit-0.9.1-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/StruckKit-0.9.1-macos-arm64.zip) | [StruckKit-0.9.1-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/StruckKit-0.9.1-linux-x86_64.tar.gz) |
+| IFSynth | Instrument: CLAP, VST3, AUv2 | [IFSynth-0.9.1-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/IFSynth-0.9.1-macos-arm64.zip) | [IFSynth-0.9.1-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/IFSynth-0.9.1-linux-x86_64.tar.gz) |
+| ModicumFM | Instrument: CLAP, VST3, AUv2 | [ModicumFM-0.9.1-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/ModicumFM-0.9.1-macos-arm64.zip) | [ModicumFM-0.9.1-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/ModicumFM-0.9.1-linux-x86_64.tar.gz) |
+| Retune | Note effect: CLAP, VST3, AUv2 | [Retune-0.9.1-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/Retune-0.9.1-macos-arm64.zip) | [Retune-0.9.1-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/Retune-0.9.1-linux-x86_64.tar.gz) |
+| NoteGran | Note effect: CLAP, AUv2 | [NoteGran-0.9.1-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/NoteGran-0.9.1-macos-arm64.zip) | [NoteGran-0.9.1-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/NoteGran-0.9.1-linux-x86_64.tar.gz) |
+| EDOSpread12 | Note effect: CLAP, AUv2 | [EDOSpread12-0.9.1-macos-arm64.zip](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/EDOSpread12-0.9.1-macos-arm64.zip) | [EDOSpread12-0.9.1-linux-x86_64.tar.gz](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/EDOSpread12-0.9.1-linux-x86_64.tar.gz) |
+| | | [SHA256SUMS.txt](https://github.com/erickampman/unlikelyware/releases/download/v0.9.1/SHA256SUMS.txt) | |
+
+AUv2 is in the macOS packages only; the Linux packages hold the CLAP and, where there is one,
+the VST3.
 
 The packages are named `<Product>-<version>-<os>-<arch>`: a `.zip` on macOS, a `.tar.gz` on
 Linux. Each holds the product, its `LICENSE` (MIT) and `THIRD_PARTY_NOTICES.md` (in
@@ -58,7 +63,7 @@ the downloads.
 To check a download, compare its checksum with its line in `SHA256SUMS.txt`:
 
 ```bash
-sha256sum ModicumFM-0.9.0-linux-x86_64.tar.gz
+sha256sum ModicumFM-0.9.1-linux-x86_64.tar.gz
 ```
 
 On macOS, `shasum -a 256` in place of `sha256sum`.
@@ -76,10 +81,11 @@ On macOS, `shasum -a 256` in place of `sha256sum`.
 
 ### Plugins
 
-Every product except StageHand and KeyboardEDO is a CLAP plugin. A 0.9.0 download holds a
-single `<Product>.clap`; from 0.9.1, the seven synths and Retune also hold a `<Product>.vst3`
-and, on macOS, a `<Product>.component` (AUv2), and EDOSpread12 and NoteGran a `.component` on macOS (NoteGran's holds its five effects). Unpack the download and put each one in its
-format's folder (create the folder if it isn't there):
+Every product except StageHand and KeyboardEDO is a plugin. Each download holds a
+`<Product>.clap`; the seven synths' and Retune's also hold a `<Product>.vst3` and, on macOS, a
+`<Product>.component` (AUv2), and EDOSpread12's and NoteGran's a `.component` on macOS
+(NoteGran's holds its five effects); 0.9.0's held the `.clap` only. Unpack the download and put
+each one in its format's folder (create the folder if it isn't there):
 
 | Format | Linux, for you | Linux, every user | macOS, for you | macOS, every user |
 |---|---|---|---|---|
@@ -112,7 +118,7 @@ you alone; that puts the command on your `PATH` and the app, with its icon, in y
 list:
 
 ```bash
-tar -xzf StageHand-0.9.0-linux-x86_64.tar.gz -C ~/.local --strip-components=1
+tar -xzf StageHand-0.9.1-linux-x86_64.tar.gz -C ~/.local --strip-components=1
 ```
 
 The same for KeyboardEDO. For every user, unpack into `/usr/local` with `sudo` instead. If
@@ -153,24 +159,25 @@ nothing until you ask it to.
 
 ## Known gaps
 
-What 0.9.0 doesn't do yet. Each product's README has its own Known gaps section, linked below.
+What 0.9.1 doesn't do yet. Each product's README has its own Known gaps section, linked below.
 
 ### Across the release
 
-- **CLAP only.** Hosts without CLAP, Logic among them, can't load the 0.9.0 plugins. VST3 and
-  AUv2 (macOS) builds of the seven synths and Retune, and AUv2s of EDOSpread12 and NoteGran,
-  come in the next preview (0.9.1).
-- **Settings may change before 1.0.0.** A project or set saved with 0.9.0 may not open the same
+- **No VST3 of NoteGran or EDOSpread12.** VST3 has no category for MIDI effects; use their CLAPs,
+  or their AUv2s in Logic.
+- **Settings may change before 1.0.0.** A project or set saved with 0.9.x may not open the same
   way in a later version.
 - **No Windows build,** and no Intel Mac build.
 - **Linux needs glibc 2.39 or later** (Ubuntu 24.04 and newer). Older distributions (Ubuntu
   22.04, Debian 12, RHEL 9) can't load the binaries.
 - **Microtonal notes need a host that passes them on.** The note effects send exact pitch as
   MIDI 2.0 Pitch 7.9 or as CLAP notes with tuning expressions. StageHand and Bitwig keep it;
-  REAPER plays Retune's, NoteGran's and EDOSpread12's output rounded to semitones.
-- **The note effects' AUv2s are for Logic.** From 0.9.1, Retune, NoteGran and EDOSpread12 come
-  as AUv2 MIDI effects on macOS, but REAPER doesn't pass on an AU MIDI effect's output: use their
-  CLAPs there.
+  REAPER plays Retune's, NoteGran's and EDOSpread12's output rounded to semitones, and Retune's
+  VST3 sends MIDI 1.0, so its output is rounded in every host.
+- **The note effects' AUv2s are for Logic.** Retune, NoteGran and EDOSpread12 come as AUv2 MIDI
+  effects on macOS, but REAPER doesn't pass on an AU MIDI effect's output: use their CLAPs there.
+- **Bitwig on Linux lists only the CLAP** when a plugin's CLAP and VST3 are both installed. The
+  CLAP is the one to use there; to load the VST3 instead, leave the `.clap` out of `~/.clap`.
 
 ### By product
 
@@ -189,7 +196,7 @@ What 0.9.0 doesn't do yet. Each product's README has its own Known gaps section,
   are silent.
 - [**Retune**](https://github.com/erickampman/Retune#known-gaps): with Dry on and a shift under a
   semitone over MIDI (StageHand, for one), you hear only the shifted note. Bitwig plays both.
-  From 0.9.1, its VST3 shows as an instrument (a VST3i in REAPER), since VST3 has no category
+  Its VST3 shows as an instrument (a VST3i in REAPER), since VST3 has no category
   for MIDI effects; it still works in front of the synth.
 - **The synths** (PlainOldSynth, StruckSynth, StruckGaussian, IFSynth, ModicumFM): MPE's upper
   zone isn't supported; a Pitch 7.25 note lasts for the sounding note only (no tuning table);
@@ -241,7 +248,7 @@ Then, in a product's checkout, built from its release tag:
 ```
 
 ```bash
-"$UW_DOWNLOADS_DIR/scripts/publish.sh" v0.9.0
+"$UW_DOWNLOADS_DIR/scripts/publish.sh" v0.9.1
 ```
 
 `package.sh` writes `<Product>-<version>-<os>-<arch>.zip` (macOS, signed, notarized and stapled)
